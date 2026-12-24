@@ -11,3 +11,7 @@ Du texte **en gras** et *en italique*.
 - un autre élément
 
 [Un lien](https://github.com)
+
+J'ai rajouté un dépôt
+
+Vu par le DG
